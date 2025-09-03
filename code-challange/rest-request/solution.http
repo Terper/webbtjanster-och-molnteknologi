@@ -1,0 +1,38 @@
+GET https://fw-teaching.fi/demo/rest/api/v1/products/ HTTP/1.1
+
+###
+
+GET https://fw-teaching.fi/demo/rest/api/v1/products/1001 HTTP/1.1
+
+###
+
+POST https://fw-teaching.fi/demo/rest/api/v1/products/ HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Janns jacka",
+    "price": 50
+}
+
+###
+
+PUT https://fw-teaching.fi/demo/rest/api/v1/products/1003 HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Blue Bandana",
+    "price": 15
+}
+
+###
+
+PATCH https://fw-teaching.fi/demo/rest/api/v1/products/1002 HTTP/1.1
+content-type: application/json
+
+{
+    "price": 20
+}
+
+###
+
+DELETE https://fw-teaching.fi/demo/rest/api/v1/products/1001 HTTP/1.1
