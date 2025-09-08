@@ -1,0 +1,9 @@
+GET http://localhost:3000/hello/Fredde HTTP/1.1
+
+###
+
+GET http://localhost:3000/weekdays/0 HTTP/1.1
+
+###
+
+GET http://localhost:3000/weekdays/7 HTTP/1.1
